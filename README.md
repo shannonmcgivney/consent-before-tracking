@@ -4,7 +4,9 @@ Vibe coding gets you a working app in an afternoon. It can also get you sued. Th
 
 These three Claude skills check your app for that mistake, fix it, and give you a quick check to run before every publish.
 
-**[⬇️ Download the pack](https://github.com/shannonmcgivney/consent-before-tracking/releases/latest/download/Consent-Before-Tracking-Pack-UNZIP-FIRST.zip)** (or grab just the 3 skill zips from [`claude-ai-uploads/`](claude-ai-uploads/)).
+**[⬇️ Download the pack](https://github.com/shannonmcgivney/consent-before-tracking/releases/latest/download/Consent-Before-Tracking-Pack-UNZIP-FIRST.zip)** (or grab just the 3 skill zips from the [latest release](https://github.com/shannonmcgivney/consent-before-tracking/releases/latest)).
+
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
 
 ## What's inside
 
